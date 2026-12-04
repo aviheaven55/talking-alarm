@@ -232,25 +232,21 @@
     </header>
 
     <div class="summary-box">
-      <strong>100% Offline &amp; Private by Design:</strong> Talking Alarm does not request the <code>INTERNET</code> permission, contains zero advertisements, uses zero third-party analytics or tracking SDKs, and does not require an account. All alarms, routines, reminders, voice recordings, calendar briefings, and backups are processed and stored strictly on your Android device.
+      <strong>Local-First &amp; Private by Design:</strong> All alarms, routines, reminders, voice recordings, calendar briefings, and backups are processed and stored strictly on your Android device and are never uploaded by us. Talking Alarm does not require an account and uses the <code>INTERNET</code> permission solely to display banner advertisements via Google AdMob.
     </div>
 
     <p>
       This Privacy Policy explains how <strong>SF Apps</strong> ("we", "our", or "us") handles information in connection with the <strong>Talking Alarm</strong> Android mobile application (<code>com.onlysf.talkingalarm</code>, the "App"), distributed via the Google Play Store. By installing or using Talking Alarm, you agree to the practices described in this Privacy Policy.
     </p>
 
-    <h2>1. Data Collection &amp; Sharing</h2>
+    <h2>1. Data Collection, Advertising &amp; Sharing</h2>
     <p>
-      <strong>We do not collect, transmit, sell, or share any personal or usage data.</strong> Because Talking Alarm operates completely offline without network permissions:
+      <strong>We do not collect, transmit, sell, or share your personal alarm, voice, or calendar data.</strong> No user account, registration, or sign-in is required.
     </p>
     <ul>
-      <li>No personal information, device identifiers, Advertising IDs, crash telemetry, or analytics leave your device.</li>
-      <li>No user account, registration, or sign-in is required.</li>
-      <li>No third-party advertising networks or tracking libraries are embedded in the App.</li>
+      <li><strong>Third-Party Advertising (Google AdMob):</strong> Talking Alarm displays banner ads using the Google Mobile Ads (AdMob) SDK. AdMob may automatically collect and process device identifiers (such as the Google Advertising ID), approximate location (derived from IP address), app interactions, and diagnostic performance data to deliver, measure, and personalize ads. You can learn more or manage ad personalization in the <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising &amp; Privacy Policy</a> and your Android device's <em>Settings &gt; Google &gt; Ads</em>.</li>
+      <li><strong>Support Emails:</strong> If you voluntarily contact us via email for technical support, we will use your email address and message solely to reply to your support request.</li>
     </ul>
-    <p>
-      If you voluntarily contact us via email for technical support, we will use your email address and message solely to reply to your support request.
-    </p>
 
     <h2>2. Data Stored Locally on Your Device</h2>
     <p>
@@ -265,14 +261,14 @@
 
     <h2>3. Android Permissions &amp; How They Are Used</h2>
     <p>
-      Talking Alarm requests only the Android permissions required for reliable alarms and optional on-device features:
+      Talking Alarm requests only the Android permissions required for reliable alarms, optional on-device features, and banner ad delivery:
     </p>
 
     <table>
       <thead>
         <tr>
           <th style="width: 36%;">Permission</th>
-          <th>On-Device Purpose</th>
+          <th>Purpose</th>
         </tr>
       </thead>
       <tbody>
@@ -308,6 +304,14 @@
         </tr>
         <tr>
           <td>
+            <code>INTERNET</code><br />
+            <code>ACCESS_NETWORK_STATE</code><br />
+            <code>AD_ID</code>
+          </td>
+          <td>Used by the Google Mobile Ads (AdMob) SDK to check network connectivity, load banner advertisements, and access the Advertising ID in accordance with Google Play policies.</td>
+        </tr>
+        <tr>
+          <td>
             <code>RECORD_AUDIO</code><br />
             <span class="tag">Optional &middot; Opt-In</span>
           </td>
@@ -337,17 +341,18 @@
 
     <h2>5. Android Auto Backup &amp; Security</h2>
     <p>
-      All local databases and personal voice recordings reside inside Android's private application sandbox. Security-sensitive local preferences (such as App Lock state and local snapshot metadata) are explicitly excluded from Android Auto Backup rules. Because the App has no network access, your alarm content cannot be intercepted in transit by the App.
+      All local databases and personal voice recordings reside inside Android's private application sandbox. Security-sensitive local preferences (such as App Lock state and local snapshot metadata) are explicitly excluded from Android Auto Backup rules. Your alarm, routine, and voice data are never transmitted to our servers.
     </p>
 
     <h2>6. Data Retention &amp; Deletion</h2>
     <p>
-      Because all data stays on your device, you have complete control over retention and deletion at all times. You may permanently delete your data by:
+      Because all alarm and voice data stays on your device, you have complete control over retention and deletion at all times. You may permanently delete your data by:
     </p>
     <ul>
       <li>Deleting individual alarms, routines, reminders, or voice recordings inside Talking Alarm;</li>
       <li>Clearing storage in Android <em>Settings &gt; Apps &gt; Talking Alarm &gt; Storage &gt; Clear Storage</em>;</li>
-      <li>Revoking optional permissions (Microphone, Calendar, Notifications) in Android App Settings at any time; or</li>
+      <li>Revoking optional permissions (Microphone, Calendar, Notifications) in Android App Settings at any time;</li>
+      <li>Resetting or opting out of your Advertising ID in Android <em>Settings &gt; Google &gt; Ads</em>; or</li>
       <li>Uninstalling Talking Alarm from your device, which permanently removes all local app data and private voice recordings.</li>
     </ul>
     <p>
@@ -356,7 +361,7 @@
 
     <h2>7. Children's Privacy</h2>
     <p>
-      Talking Alarm is a general-audience alarm utility and does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction). Because the App operates offline with zero data collection, no personal data is collected from users of any age.
+      Talking Alarm is a general-audience alarm utility intended for users aged 13 and older (and is not directed to children under 13 or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
     </p>
 
     <h2>8. Changes to This Privacy Policy</h2>
